@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Otro Veracruz | Turismo Inteligente y Sustentable</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            tinta: '#17505A',
+            'tinta-oscura': '#0F363D',
+            salvia: '#8AA78F',
+            'salvia-profunda': '#5E8068',
+            mostaza: '#D4A03D',
+            ladrillo: '#B0472D',
+            ciruela: '#8E2F5B',
+            hueso: '#FAF6EF',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+    .hero-bg {
+      background-image:
+        linear-gradient(180deg, rgba(15, 54, 61, 0.58) 0%, rgba(23, 80, 90, 0.50) 55%, rgba(15, 54, 61, 0.78) 100%),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/Atardecer_en_playa_Mocambo,_Veracruz.jpg?width=1600');
+      background-size: cover;
+      background-position: center;
+    }
+    .cta-bg {
+      background-image:
+        linear-gradient(rgba(23, 80, 90, 0.88), rgba(15, 54, 61, 0.92)),
+        url('https://commons.wikimedia.org/wiki/Special:FilePath/En_Coatepec,_Veracruz_(28_June_2008).jpg?width=1400');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-hueso text-tinta antialiased">
+
+  <!-- BARRA SUPERIOR DE CONTACTO -->
+  <div class="bg-tinta text-white/90 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5">
+          <span class="inline-block w-2 h-2 rounded-full bg-mostaza"></span>
+          Turismo Sustentable · Veracruz, México
+        </span>
+        <span class="hidden sm:inline text-white/40">|</span>
+        <span class="hidden sm:inline">contacto@elotroveracruz.mx</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="hidden md:inline text-salvia">Pagos flexibles: Tarjeta · SPEI · OXXO</span>
+        <a href="https://wa.me/525500000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20El%20Otro%20Veracruz"
+           class="font-semibold text-mostaza hover:text-white transition-colors">
+          WhatsApp: +52 55 0000 0000
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER PRINCIPAL BLANCO LIMPIO (sin logo V, con acentos ciruela) -->
+  <header class="bg-white sticky top-0 z-50 shadow-sm border-b border-tinta/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <!-- Espacio reservado para logo futuro -->
+        <div class="font-serif font-bold text-2xl leading-none text-tinta group-hover:text-ciruela transition-colors">
+          El Otro Veracruz
+        </div>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-7 text-sm font-semibold text-tinta">
+        <li><a href="index.html" class="text-ciruela border-b-2 border-ciruela pb-1">Inicio</a></li>
+        <li><a href="#destinos" class="hover:text-ciruela transition-colors">Destinos</a></li>
+        <li><a href="#experiencias" class="hover:text-ciruela transition-colors">Experiencias</a></li>
+        <li><a href="#beneficios" class="hover:text-ciruela transition-colors">¿Por qué nosotros?</a></li>
+        <li><a href="proveedores.html" class="hover:text-ciruela transition-colors">Prestadores</a></li>
+        <li><a href="viajes.html" class="hover:text-ciruela transition-colors">Comunidad</a></li>
+      </ul>
+
+      <a href="https://wa.me/525500000000?text=Hola%2C%20quiero%20planear%20mi%20viaje%20con%20El%20Otro%20Veracruz&utm_source=web&utm_medium=header&utm_campaign=general"
+         class="bg-ciruela text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-tinta transition-colors shadow-sm">
+        Planear mi viaje
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-bg relative min-h-[78vh] flex items-center justify-center text-center px-4 pt-12 pb-28">
+    <div class="relative z-10 max-w-4xl mx-auto text-white">
+      <span class="inline-block bg-mostaza text-tinta-oscura px-4 py-1.5 rounded-full text-xs font-extrabold tracking-wider uppercase mb-5 shadow">
+        Veracruz tiene mucho más que mostrar
+      </span>
+      <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold mb-5 leading-tight drop-shadow-md">
+        Descubre el Veracruz auténtico
+      </h1>
+      <p class="text-base sm:text-lg md:text-xl text-white/95 max-w-2xl mx-auto mb-8 font-normal leading-relaxed">
+        Seis municipios alternativos con café de altura, pozas naturales, lagunas costeras y cultura viva. Escapadas transparentes desde <strong>$1,500 MXN</strong> con atención directa a prestadores locales.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3.5 justify-center">
+        <a href="#destinos"
+           class="bg-mostaza text-tinta-oscura px-8 py-3.5 rounded-lg font-bold text-base hover:bg-white transition-colors shadow-lg">
+          Explorar los 6 destinos
+        </a>
+        <a href="proveedores.html"
+           class="bg-white/15 backdrop-blur-sm border-2 border-white text-white px-8 py-3.5 rounded-lg font-bold text-base hover:bg-ciruela hover:border-ciruela transition-colors">
+          ¿Eres prestador local?
+        </a>
+      </div>
+    </div>
+
+    <!-- BUSCADOR FLOTANTE CON ACENTO CIRUELA -->
+    <div class="absolute -bottom-16 left-0 right-0 px-4 z-20">
+      <div class="max-w-5xl mx-auto bg-white rounded-xl shadow-xl p-4 md:p-6 border-t-4 border-ciruela">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end">
+          <div>
+            <label for="filtroDestino" class="block text-xs font-bold text-tinta uppercase tracking-wider mb-1.5">Municipio</label>
+            <select id="filtroDestino" class="w-full bg-hueso border border-salvia/50 rounded-lg px-3.5 py-2.5 text-sm text-tinta font-medium focus:outline-none focus:ring-2 focus:ring-ciruela">
+              <option value="todos">Todos los destinos (6)</option>
+              <option value="Xico">Xico</option>
+              <option value="Fortín">Fortín</option>
+              <option value="Hueyapan de Ocampo">Hueyapan de Ocampo</option>
+              <option value="Actopan">Actopan</option>
+              <option value="Tamiahua">Tamiahua</option>
+              <option value="Atlahuilco">Atlahuilco</option>
+            </select>
+          </div>
+          <div>
+            <label for="filtroCategoria" class="block text-xs font-bold text-tinta uppercase tracking-wider mb-1.5">Experiencia</label>
+            <select id="filtroCategoria" class="w-full bg-hueso border border-salvia/50 rounded-lg px-3.5 py-2.5 text-sm text-tinta font-medium focus:outline-none focus:ring-2 focus:ring-ciruela">
+              <option value="todas">Todas las experiencias</option>
+              <option value="cafe">Café, Montaña y Tradición</option>
+              <option value="costa">Costa, Naturaleza y Descanso</option>
+              <option value="aventura">Aventura y Cultura Viva</option>
+            </select>
+          </div>
+          <div>
+            <label for="filtroTemporada" class="block text-xs font-bold text-tinta uppercase tracking-wider mb-1.5">Temporada ideal</label>
+            <select id="filtroTemporada" class="w-full bg-hueso border border-salvia/50 rounded-lg px-3.5 py-2.5 text-sm text-tinta font-medium focus:outline-none focus:ring-2 focus:ring-ciruela">
+              <option value="todas">Cualquier temporada</option>
+              <option value="alta">Temporada Alta / Desvío</option>
+              <option value="valle">Temporada Valle (tranquila)</option>
+            </select>
+          </div>
+          <button onclick="aplicarFiltros()"
+                  class="w-full bg-tinta text-white px-6 py-2.5 rounded-lg font-bold text-sm hover:bg-ciruela transition-colors flex items-center justify-center gap-2 h-[42px]">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            Buscar rutas
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPACIADOR -->
+  <div class="h-24 md:h-28"></div>
+
+  <!-- FRANJA DE CATEGORÍAS RÁPIDAS -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-6">
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <button onclick="filtrarPorBoton('todas', this)" class="cat-btn bg-tinta text-white px-5 py-2 rounded-full text-sm font-semibold shadow-sm transition-colors">
+        Todos los destinos (6)
+      </button>
+      <button onclick="filtrarPorBoton('cafe', this)" class="cat-btn bg-white text-tinta border border-salvia/60 hover:bg-salvia-profunda hover:text-white px-5 py-2 rounded-full text-sm font-semibold transition-colors">
+        Café y Montaña
+      </button>
+      <button onclick="filtrarPorBoton('costa', this)" class="cat-btn bg-white text-tinta border border-salvia/60 hover:bg-ciruela hover:text-white px-5 py-2 rounded-full text-sm font-semibold transition-colors">
+        Costa y Descanso
+      </button>
+      <button onclick="filtrarPorBoton('aventura', this)" class="cat-btn bg-white text-tinta border border-salvia/60 hover:bg-ladrillo hover:text-white px-5 py-2 rounded-full text-sm font-semibold transition-colors">
+        Aventura y Cultura Viva
+      </button>
+    </div>
+  </section>
+
+  <!-- CUADRÍCULA DE DESTINOS Y PAQUETES -->
+  <section id="destinos" class="py-12 bg-hueso">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 border-b border-salvia/40 pb-5">
+        <div>
+          <span class="text-ciruela font-bold tracking-widest uppercase text-xs">Cartera Piloto Anti-Saturación</span>
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-tinta mt-1">
+            Destinos y Escapadas en El Otro Veracruz
+          </h2>
+          <p class="text-tinta/75 mt-2 max-w-2xl text-sm md:text-base">
+            Rutas diseñadas con Ciencia de Datos para ofrecerte paisajes auténticos con capacidad disponible y vigilancia climática semanal.
+          </p>
+        </div>
+        <div id="contadorResultados" class="text-xs font-bold uppercase tracking-wider text-salvia-profunda mt-3 md:mt-0">
+          Mostrando 6 de 6 destinos
+        </div>
+      </div>
+
+      <div id="gridDestinos" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+
+        <!-- 1. XICO -->
+        <article class="destino-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-salvia/30 flex flex-col"
+                 data-nombre="Xico" data-categoria="cafe" data-temporada="alta">
+          <div class="relative h-56 overflow-hidden">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fiestas_Patronales_De_Xico_Veracruz_M%C3%A9xico_(116429331).jpeg?width=960"
+                 alt="Fiestas y tradición en Xico, Veracruz"
+                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-3 left-3 bg-salvia-profunda text-white text-xs font-bold px-3 py-1 rounded-md shadow">
+              Café y Montaña
+            </span>
+            <span class="absolute bottom-3 right-3 bg-tinta/90 text-mostaza text-[11px] font-bold px-2.5 py-1 rounded">
+              Temporada Alta / Desvío
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-1.5">
+              <h3 class="font-serif text-2xl font-bold text-tinta">Xico</h3>
+              <span class="text-xs font-semibold text-salvia-profunda bg-salvia/20 px-2.5 py-0.5 rounded-full">Fin de semana</span>
+            </div>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed flex-1">
+              Pueblo mágico entre cafetales y neblina. Recorre fincas tradicionales, disfruta cata de café de altura, cascada de Texolo y cocina típica.
+            </p>
+            <div class="text-xs text-tinta/80 bg-hueso rounded-lg p-3 mb-4 space-y-1">
+              <div><strong>Incluye:</strong> Visita a finca + cata de café + recorrido histórico</div>
+              <div><strong>Capacidad:</strong> Amplia disponibilidad · Riesgo de saturación bajo</div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <div>
+                <span class="block text-[11px] text-gray-500 uppercase font-semibold">Presupuesto orientativo</span>
+                <span class="text-xl font-extrabold text-tinta">$1,500 <span class="text-xs font-semibold text-gray-500">MXN</span></span>
+              </div>
+              <button onclick="abrirModal('Xico', 'Café y Montaña', '$1,500 MXN', 'Finca cafetalera, cata de café de altura, cascada de Texolo y gastronomía tradicional.', 'xico_cafe', 'Temporada Alta / Desvío (Abr-Ago y Dic)')"
+                      class="bg-ladrillo text-white text-xs font-bold px-4 py-2.5 rounded-lg hover:bg-ciruela transition-colors">
+                Ver ruta
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. FORTÍN -->
+        <article class="destino-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-salvia/30 flex flex-col"
+                 data-nombre="Fortín" data-categoria="cafe" data-temporada="alta">
+          <div class="relative h-56 overflow-hidden">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pico_de_Orizaba_desde_Fortin.jpg?width=960"
+                 alt="Vista del Pico de Orizaba desde Fortín, Veracruz"
+                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-3 left-3 bg-salvia-profunda text-white text-xs font-bold px-3 py-1 rounded-md shadow">
+              Café y Montaña
+            </span>
+            <span class="absolute bottom-3 right-3 bg-tinta/90 text-mostaza text-[11px] font-bold px-2.5 py-1 rounded">
+              Temporada Alta / Desvío
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-1.5">
+              <h3 class="font-serif text-2xl font-bold text-tinta">Fortín</h3>
+              <span class="text-xs font-semibold text-salvia-profunda bg-salvia/20 px-2.5 py-0.5 rounded-full">Fin de semana</span>
+            </div>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed flex-1">
+              Jardines de flores y miradores hacia el Pico de Orizaba. Ideal para fotografía de montaña, rutas cafetaleras y descanso sin filas.
+            </p>
+            <div class="text-xs text-tinta/80 bg-hueso rounded-lg p-3 mb-4 space-y-1">
+              <div><strong>Incluye:</strong> Miradores de montaña + viveros de orquídeas + ruta de café</div>
+              <div><strong>Capacidad:</strong> Amplia disponibilidad · Alternativa a Altas Montañas</div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <div>
+                <span class="block text-[11px] text-gray-500 uppercase font-semibold">Presupuesto orientativo</span>
+                <span class="text-xl font-extrabold text-tinta">$1,350 <span class="text-xs font-semibold text-gray-500">MXN</span></span>
+              </div>
+              <button onclick="abrirModal('Fortín', 'Café y Montaña', '$1,350 MXN', 'Vistas al Pico de Orizaba, viveros de flores y orquídeas, barranca de Metlac y cata de café.', 'fortin_montana', 'Temporada Alta / Desvío (Abr-Ago y Dic)')"
+                      class="bg-ladrillo text-white text-xs font-bold px-4 py-2.5 rounded-lg hover:bg-ciruela transition-colors">
+                Ver ruta
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. ACTOPAN -->
+        <article class="destino-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-salvia/30 flex flex-col"
+                 data-nombre="Actopan" data-categoria="costa" data-temporada="alta valle">
+          <div class="relative h-56 overflow-hidden">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/El_Descabezadero-Actopan-Veracruz-Mexico.jpg?width=960"
+                 alt="El Descabezadero en Actopan, Veracruz"
+                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-3 left-3 bg-ciruela text-white text-xs font-bold px-3 py-1 rounded-md shadow">
+              Costa y Naturaleza
+            </span>
+            <span class="absolute bottom-3 right-3 bg-tinta/90 text-mostaza text-[11px] font-bold px-2.5 py-1 rounded">
+              Alta y Valle
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-1.5">
+              <h3 class="font-serif text-2xl font-bold text-tinta">Actopan</h3>
+              <span class="text-xs font-semibold text-ciruela bg-ciruela/10 px-2.5 py-0.5 rounded-full">1 a 2 días</span>
+            </div>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed flex-1">
+              Nacimiento del río en El Descabezadero, manglares y costa tranquila. La alternativa natural y cercana frente a playas saturadas.
+            </p>
+            <div class="text-xs text-tinta/80 bg-hueso rounded-lg p-3 mb-4 space-y-1">
+              <div><strong>Incluye:</strong> El Descabezadero + paseo costero + gastronomía local</div>
+              <div><strong>Capacidad:</strong> Alternativa directa a Tecolutla todo el año</div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <div>
+                <span class="block text-[11px] text-gray-500 uppercase font-semibold">Presupuesto orientativo</span>
+                <span class="text-xl font-extrabold text-tinta">$1,450 <span class="text-xs font-semibold text-gray-500">MXN</span></span>
+              </div>
+              <button onclick="abrirModal('Actopan', 'Costa y Naturaleza', '$1,450 MXN', 'Salto de agua El Descabezadero, sendero ribereño, costa tranquila y cocina del Golfo.', 'actopan_costa', 'Disponible en Temporada Alta y Valle')"
+                      class="bg-ladrillo text-white text-xs font-bold px-4 py-2.5 rounded-lg hover:bg-ciruela transition-colors">
+                Ver ruta
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. TAMIAHUA -->
+        <article class="destino-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-salvia/30 flex flex-col"
+                 data-nombre="Tamiahua" data-categoria="costa" data-temporada="valle">
+          <div class="relative h-56 overflow-hidden">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amanecer_en_Playa_Chachalacas,_Veracruz.jpg?width=960"
+                 alt="Amanecer costero representativo de la costa de Veracruz"
+                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-3 left-3 bg-ciruela text-white text-xs font-bold px-3 py-1 rounded-md shadow">
+              Costa y Descanso
+            </span>
+            <span class="absolute bottom-3 right-3 bg-salvia-profunda text-white text-[11px] font-bold px-2.5 py-1 rounded">
+              Ideal Temporada Valle
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-1.5">
+              <h3 class="font-serif text-2xl font-bold text-tinta">Tamiahua</h3>
+              <span class="text-xs font-semibold text-ciruela bg-ciruela/10 px-2.5 py-0.5 rounded-full">Fin de semana</span>
+            </div>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed flex-1">
+              Laguna, manglares, paseos en lancha y mariscos recién pescados. Perfecta para desconectarse del ruido con la mayor oferta hotelera del piloto.
+            </p>
+            <div class="text-xs text-tinta/80 bg-hueso rounded-lg p-3 mb-4 space-y-1">
+              <div><strong>Incluye:</strong> Recorrido en laguna + isla y manglares + comida de mar</div>
+              <div><strong>Capacidad:</strong> Mayor base de hospedaje · Ideal Ene-Mar y Sep-Nov</div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <div>
+                <span class="block text-[11px] text-gray-500 uppercase font-semibold">Presupuesto orientativo</span>
+                <span class="text-xl font-extrabold text-tinta">$1,600 <span class="text-xs font-semibold text-gray-500">MXN</span></span>
+              </div>
+              <button onclick="abrirModal('Tamiahua', 'Costa y Descanso', '$1,600 MXN', 'Paseo en lancha por la laguna de Tamiahua, manglares, gastronomía marina y playas serenas.', 'tamiahua_laguna', 'Temporada Valle (Ene-Mar y Sep-Nov)')"
+                      class="bg-ladrillo text-white text-xs font-bold px-4 py-2.5 rounded-lg hover:bg-ciruela transition-colors">
+                Ver ruta
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. HUEYAPAN DE OCAMPO -->
+        <article class="destino-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-salvia/30 flex flex-col"
+                 data-nombre="Hueyapan de Ocampo" data-categoria="aventura" data-temporada="alta">
+          <div class="relative h-56 overflow-hidden">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Frutos_de_Hueyapan.jpg?width=960"
+                 alt="Frutos y naturaleza en Hueyapan de Ocampo, Veracruz"
+                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-3 left-3 bg-ladrillo text-white text-xs font-bold px-3 py-1 rounded-md shadow">
+              Aventura y Selva
+            </span>
+            <span class="absolute bottom-3 right-3 bg-mostaza text-tinta-oscura text-[11px] font-bold px-2.5 py-1 rounded">
+              Cupo controlado
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-1.5">
+              <h3 class="font-serif text-2xl font-bold text-tinta">Hueyapan de Ocampo</h3>
+              <span class="text-xs font-semibold text-ladrillo bg-ladrillo/10 px-2.5 py-0.5 rounded-full">Ecoturismo</span>
+            </div>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed flex-1">
+              Pozas naturales, senderismo, rapel y frutos de la región de Los Tuxtlas. Experiencias guiadas en grupos pequeños para cuidar el entorno.
+            </p>
+            <div class="text-xs text-tinta/80 bg-hueso rounded-lg p-3 mb-4 space-y-1">
+              <div><strong>Incluye:</strong> Senderismo + pozas naturales + guía comunitario</div>
+              <div><strong>Capacidad:</strong> Monitoreo semanal de cupo y clima (Open-Meteo)</div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <div>
+                <span class="block text-[11px] text-gray-500 uppercase font-semibold">Presupuesto orientativo</span>
+                <span class="text-xl font-extrabold text-tinta">$1,650 <span class="text-xs font-semibold text-gray-500">MXN</span></span>
+              </div>
+              <button onclick="abrirModal('Hueyapan de Ocampo', 'Aventura y Selva', '$1,650 MXN', 'Pozas naturales, senderismo, rapel con guías locales y sabores de la región de Los Tuxtlas.', 'hueyapan_aventura', 'Temporada Alta con control semanal de cupo')"
+                      class="bg-ladrillo text-white text-xs font-bold px-4 py-2.5 rounded-lg hover:bg-ciruela transition-colors">
+                Ver ruta
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. ATLAHUILCO -->
+        <article class="destino-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-salvia/30 flex flex-col"
+                 data-nombre="Atlahuilco" data-categoria="aventura" data-temporada="alta">
+          <div class="relative h-56 overflow-hidden">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parroquia_de_San_Juan_Bautista_Coscomatepec.jpg?width=960"
+                 alt="Arquitectura y cultura serrana en Veracruz"
+                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-3 left-3 bg-mostaza text-tinta-oscura text-xs font-bold px-3 py-1 rounded-md shadow">
+              Cultura Viva
+            </span>
+            <span class="absolute bottom-3 right-3 bg-mostaza text-tinta-oscura text-[11px] font-bold px-2.5 py-1 rounded">
+              Cupo controlado
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-1.5">
+              <h3 class="font-serif text-2xl font-bold text-tinta">Atlahuilco</h3>
+              <span class="text-xs font-semibold text-ciruela bg-ciruela/10 px-2.5 py-0.5 rounded-full">Cultural</span>
+            </div>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed flex-1">
+              Tradición serrana, talleres artesanales y gastronomía ancestral en un entorno tranquilo. Visitas responsables con reservación previa.
+            </p>
+            <div class="text-xs text-tinta/80 bg-hueso rounded-lg p-3 mb-4 space-y-1">
+              <div><strong>Incluye:</strong> Talleres artesanales + cocina tradicional + caminata serrana</div>
+              <div><strong>Capacidad:</strong> Cupo limitado para proteger a la comunidad</div>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
+              <div>
+                <span class="block text-[11px] text-gray-500 uppercase font-semibold">Presupuesto orientativo</span>
+                <span class="text-xl font-extrabold text-tinta">$1,200 <span class="text-xs font-semibold text-gray-500">MXN</span></span>
+              </div>
+              <button onclick="abrirModal('Atlahuilco', 'Cultura Viva', '$1,200 MXN', 'Inmersión cultural comunitaria, talleres artesanales y gastronomía tradicional en la sierra.', 'atlahuilco_cultura', 'Temporada Alta con cupo controlado')"
+                      class="bg-ladrillo text-white text-xs font-bold px-4 py-2.5 rounded-lg hover:bg-ciruela transition-colors">
+                Ver ruta
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE DESTACADO DE EXPERIENCIA -->
+  <section id="experiencias" class="py-16 bg-white border-y border-salvia/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="relative rounded-2xl overflow-hidden shadow-lg h-80 lg:h-[390px]">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/En_Coatepec,_Veracruz_(28_June_2008).jpg?width=1200"
+               alt="Paisaje tradicional cafetalero de Veracruz"
+               class="w-full h-full object-cover">
+          <div class="absolute bottom-4 left-4 right-4 bg-tinta/90 backdrop-blur-sm text-white p-4 rounded-xl border-l-4 border-ciruela flex items-center justify-between">
+            <div>
+              <div class="text-xs text-mostaza font-bold uppercase tracking-wider">Escapada recomendada</div>
+              <div class="font-serif text-lg font-bold">Ruta Café, Montaña y Costa Tranquila</div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs text-white/70">Ticket promedio</div>
+              <div class="text-lg font-extrabold text-mostaza">$1,500 MXN</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <span class="text-ciruela font-bold uppercase tracking-widest text-xs">Viaja inteligente y sin contratiempos</span>
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-tinta mt-2 mb-4">
+            Información clara desde tu celular antes de salir
+          </h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            En <strong>El Otro Veracruz</strong> conectamos datos de temporada, clima en tiempo real y disponibilidad de hospedaje para que planees tu escapada de fin de semana sin precios inflados ni destinos abarrotados.
+          </p>
+          <ul class="space-y-3 text-sm text-tinta mb-7">
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-ciruela text-white flex items-center justify-center text-xs font-bold mt-0.5">✓</span>
+              <span><strong>Pagos flexibles:</strong> aparta con tarjeta, transferencia SPEI o pago en OXXO.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-ciruela text-white flex items-center justify-center text-xs font-bold mt-0.5">✓</span>
+              <span><strong>Alerta climática preventiva:</strong> revisamos lluvia y viento (Open-Meteo) antes de confirmar salidas.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-ciruela text-white flex items-center justify-center text-xs font-bold mt-0.5">✓</span>
+              <span><strong>Atención directa por WhatsApp:</strong> sin intermediarios, apoyando la economía de cada municipio.</span>
+            </li>
+          </ul>
+          <a href="https://wa.me/525500000000?text=Hola%2C%20quiero%20armar%20una%20escapada%20de%20fin%20de%20semana%20en%20El%20Otro%20Veracruz"
+             class="inline-block bg-ciruela text-white px-7 py-3.5 rounded-lg font-bold text-sm hover:bg-tinta transition-colors shadow">
+            Cotizar escapada por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE BENEFICIOS -->
+  <section id="beneficios" class="py-16 bg-hueso">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-ciruela font-bold uppercase tracking-widest text-xs">Nuestro Modelo</span>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-tinta mt-1 mb-3">¿Por qué viajar con El Otro Veracruz?</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto text-sm md:text-base">
+          Una propuesta de turismo inteligente que cuida tu experiencia y protege a las comunidades receptoras.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-7 rounded-xl border-t-4 border-salvia-profunda shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 bg-salvia/25 rounded-lg flex items-center justify-center text-salvia-profunda mb-4 font-bold text-xl">1</div>
+          <h3 class="font-bold text-tinta text-lg mb-2">Destinos sin saturación</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Evitamos los polos masificados para que disfrutes paisajes auténticos, mejores precios y trato cercano.</p>
+        </div>
+        <div class="bg-white p-7 rounded-xl border-t-4 border-mostaza shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 bg-mostaza/25 rounded-lg flex items-center justify-center text-ladrillo mb-4 font-bold text-xl">2</div>
+          <h3 class="font-bold text-tinta text-lg mb-2">Derrama 100% local</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Te conectamos directamente con guías, fincas, cabañas y artesanos verificados de cada municipio.</p>
+        </div>
+        <div class="bg-white p-7 rounded-xl border-t-4 border-ciruela shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 bg-ciruela/15 rounded-lg flex items-center justify-center text-ciruela mb-4 font-bold text-xl">3</div>
+          <h3 class="font-bold text-tinta text-lg mb-2">Monitoreo climático</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Supervisamos lluvia, viento y capacidad semanal para cuidar tu seguridad y a las comunidades anfitrionas.</p>
+        </div>
+        <div class="bg-white p-7 rounded-xl border-t-4 border-tinta shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 bg-tinta/10 rounded-lg flex items-center justify-center text-tinta mb-4 font-bold text-xl">4</div>
+          <h3 class="font-bold text-tinta text-lg mb-2">Precios transparentes</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Consulta costos orientativos desde tu celular y cotiza sin compromisos antes de viajar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-bg py-20 text-white text-center px-4">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">¿Listo para descubrir El Otro Veracruz?</h2>
+      <p class="text-base md:text-lg text-white/90 mb-8 leading-relaxed">
+        Arma tu ruta de fin de semana con respaldo de prestadores locales, precios claros y respeto a cada comunidad.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="https://wa.me/525500000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20rutas%20de%20El%20Otro%20Veracruz"
+           class="bg-mostaza text-tinta-oscura px-8 py-3.5 rounded-lg font-bold text-base hover:bg-white transition-colors shadow-lg">
+          Cotizar por WhatsApp
+        </a>
+        <a href="proveedores.html"
+           class="bg-transparent border-2 border-white text-white px-8 py-3.5 rounded-lg font-bold text-base hover:bg-ciruela hover:border-ciruela transition-colors">
+          Ver prestadores locales
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (sin logo V, con línea superior ciruela) -->
+  <footer class="bg-tinta-oscura text-white pt-14 pb-8 border-t-4 border-ciruela">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 mb-10">
+        <div>
+          <div class="mb-4">
+            <div class="font-serif font-bold text-xl leading-tight">El Otro Veracruz</div>
+            <div class="text-[11px] text-mostaza font-semibold tracking-widest uppercase mt-0.5">Turismo Sustentable</div>
+          </div>
+          <p class="text-xs text-white/70 leading-relaxed">
+            Plataforma piloto de turismo inteligente y sustentable diseñada en la Licenciatura en Ciencias de Datos para Negocios (UNRC, Grupo 502).
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-sm uppercase tracking-wider mb-4 text-mostaza">Destinos Piloto</h4>
+          <ul class="space-y-2 text-sm text-white/80">
+            <li><a href="#destinos" class="hover:text-mostaza transition-colors">Xico y Fortín (Café y Montaña)</a></li>
+            <li><a href="#destinos" class="hover:text-mostaza transition-colors">Actopan y Tamiahua (Costa)</a></li>
+            <li><a href="#destinos" class="hover:text-mostaza transition-colors">Hueyapan de Ocampo (Aventura)</a></li>
+            <li><a href="#destinos" class="hover:text-mostaza transition-colors">Atlahuilco (Cultura Viva)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-sm uppercase tracking-wider mb-4 text-mostaza">Ecosistema</h4>
+          <ul class="space-y-2 text-sm text-white/80">
+            <li><a href="proveedores.html" class="hover:text-mostaza transition-colors">Registro de Prestadores</a></li>
+            <li><a href="viajes.html" class="hover:text-mostaza transition-colors">Comunidad de Viajeros</a></li>
+            <li><a href="enviar-viaje.html" class="hover:text-mostaza transition-colors">Compartir mi Experiencia</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-sm uppercase tracking-wider mb-4 text-mostaza">Contacto</h4>
+          <ul class="space-y-2 text-sm text-white/80">
+            <li>contacto@elotroveracruz.mx</li>
+            <li>WhatsApp: +52 55 0000 0000</li>
+            <li class="text-xs text-salvia pt-1">Pagos: Tarjeta · SPEI · OXXO</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-white/60">
+        <p>© 2026 El Otro Veracruz · Proyecto Académico de Turismo Sustentable y Ciencia de Datos.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-mostaza transition-colors">Aviso de Privacidad (LFPDPPP)</a>
+          <a href="#" class="hover:text-mostaza transition-colors">Términos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALLE DE RUTA -->
+  <div id="modalRuta" class="fixed inset-0 bg-tinta-oscura/70 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border-t-4 border-ciruela relative">
+      <button onclick="cerrarModal()" class="absolute top-4 right-4 text-gray-400 hover:text-ciruela font-bold text-xl">✕</button>
+      <span id="modalCategoria" class="inline-block bg-ciruela text-white text-xs font-bold px-3 py-1 rounded-full mb-2"></span>
+      <h3 id="modalTitulo" class="font-serif text-2xl font-bold text-tinta mb-2"></h3>
+      <p id="modalDesc" class="text-sm text-gray-600 mb-4 leading-relaxed"></p>
+      <div class="bg-hueso rounded-xl p-4 text-sm text-tinta space-y-2 mb-5">
+        <div><strong>Presupuesto orientativo:</strong> <span id="modalPrecio" class="text-ladrillo font-bold"></span></div>
+        <div><strong>Ventana recomendada:</strong> <span id="modalTemp"></span></div>
+        <div><strong>Métodos de pago:</strong> Tarjeta, SPEI u OXXO</div>
+        <div class="text-xs text-salvia-profunda"><strong>Control sustentable:</strong> Confirmación sujeta a cupo disponible y monitoreo climático Open-Meteo.</div>
+      </div>
+      <div class="flex gap-3">
+        <a id="modalWhatsapp" href="#" target="_blank"
+           class="flex-1 bg-ciruela text-white text-center py-3 rounded-lg font-bold text-sm hover:bg-tinta transition-colors">
+          Consultar por WhatsApp
+        </a>
+        <button onclick="cerrarModal()" class="px-5 py-3 rounded-lg border border-gray-300 text-sm font-semibold text-gray-600 hover:bg-gray-100">
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT PARA FILTROS Y MODAL -->
+  <script>
+    function aplicarFiltros() {
+      const dest = document.getElementById('filtroDestino').value;
+      const cat = document.getElementById('filtroCategoria').value;
+      const temp = document.getElementById('filtroTemporada').value;
+      const cards = document.querySelectorAll('.destino-card');
+      let visibles = 0;
+
+      cards.forEach(card => {
+        const matchDest = (dest === 'todos' || card.dataset.nombre === dest);
+        const matchCat = (cat === 'todas' || card.dataset.categoria === cat);
+        const matchTemp = (temp === 'todas' || card.dataset.temporada.includes(temp));
+
+        if (matchDest && matchCat && matchTemp) {
+          card.style.display = 'flex';
+          visibles++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      document.getElementById('contadorResultados').textContent = `Mostrando ${visibles} de 6 destinos`;
+      document.getElementById('destinos').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function filtrarPorBoton(cat, boton) {
+      document.getElementById('filtroDestino').value = 'todos';
+      document.getElementById('filtroCategoria').value = cat;
+      document.getElementById('filtroTemporada').value = 'todas';
+
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.classList.remove('bg-tinta', 'text-white');
+        btn.classList.add('bg-white', 'text-tinta');
+      });
+      boton.classList.remove('bg-white', 'text-tinta');
+      boton.classList.add('bg-tinta', 'text-white');
+
+      aplicarFiltros();
+    }
+
+    function abrirModal(nombre, categoria, precio, desc, utmCamp, temp) {
+      document.getElementById('modalTitulo').textContent = nombre;
+      document.getElementById('modalCategoria').textContent = categoria;
+      document.getElementById('modalPrecio').textContent = precio;
+      document.getElementById('modalDesc').textContent = desc;
+      document.getElementById('modalTemp').textContent = temp;
+      const msg = encodeURIComponent(`Hola, quiero información sobre la ruta a ${nombre} (${precio}) en El Otro Veracruz.`);
+      document.getElementById('modalWhatsapp').href =
+        `https://wa.me/525500000000?text=${msg}&utm_source=web&utm_medium=micrositio&utm_campaign=${utmCamp}`;
+
+      const modal = document.getElementById('modalRuta');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function cerrarModal() {
+      const modal = document.getElementById('modalRuta');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  </script>
+
+</body>
+</html>
