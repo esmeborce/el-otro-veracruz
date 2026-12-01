@@ -1,0 +1,217 @@
+﻿clave_municipio,municipio,actividad,familia,num_afirmaciones,soporte_texto_original,fuentes_id,urls_fuente,excluido_por_saturacion
+30004,Actopan,archaeological_visit,history_culture,3,3,WEB4,https://veracruz.mx/productos.php,0
+30004,Actopan,birdwatching,nature_observation,2,2,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30004,Actopan,boat_excursion,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30004,Actopan,rafting,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30004,Actopan,snorkeling,water_adventure,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30004,Actopan,swimming,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30009,Alto Lucero de Gutiérrez Barrios,snorkeling,water_adventure,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30011,Alvarado,boat_excursion,water_adventure,7,7,WEB4,https://veracruz.mx/productos.php,0
+30011,Alvarado,snorkeling,water_adventure,2,2,WEB4,https://veracruz.mx/productos.php,0
+30014,Amatlán de los Reyes,coffee_cupping,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30014,Amatlán de los Reyes,coffee_depulping,food_agriculture,2,2,WEB4|PDF5,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30014,Amatlán de los Reyes,coffee_farm_visit,food_agriculture,4,4,WEB4,https://veracruz.mx/productos.php,0
+30014,Amatlán de los Reyes,coffee_harvesting,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30014,Amatlán de los Reyes,coffee_planting,food_agriculture,2,2,WEB4|PDF5,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30014,Amatlán de los Reyes,coffee_tasting,food_agriculture,2,2,WEB4,https://veracruz.mx/productos.php,0
+30017,Apazapan,hiking,land_adventure,1,0,OFFICIAL-SECTUR_NAT,https://www.veracruz.gob.mx/turismo/turismo-de-naturaleza/,0
+30020,Atlahuilco,ancestral_ritual_participation,wellness_spiritual,1,1,WEB4,https://veracruz.mx/productos.php,0
+30020,Atlahuilco,backstrap_loom_weaving,traditional_crafts,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30020,Atlahuilco,ceremony_honoring_mother_earth,other_specific_unclassified,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30020,Atlahuilco,clay_modelling_workshop,traditional_crafts,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30020,Atlahuilco,natural_dye_production,traditional_crafts,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30021,Atoyac,ancestral_ritual_participation,wellness_spiritual,1,1,WEB4,https://veracruz.mx/productos.php,0
+30021,Atoyac,hiking,land_adventure,4,4,WEB4,https://veracruz.mx/productos.php,0
+30021,Atoyac,kayaking,water_adventure,5,5,WEB4|PDF4,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30021,Atoyac,rappelling,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,0
+30023,Atzalan,archaeological_visit,history_culture,2,0,HISTPROOF-SRC-302868785|HISTPROOF-SRC-3763810265,https://lugares.inah.gob.mx/es/node/4391|https://lugares.inah.gob.mx/es/node/4483,0
+30028,Boca del Río,river_boat_navigation,water_adventure,1,0,HISTPROOF-SRC-3014722724,https://www.veracruz.gob.mx/2025/05/02/visita-boca-del-rio-modernidad-sabor-y-tradicion-a-la-orilla-del-mar/,1
+30157,Castillo de Teayo,archaeological_visit,history_culture,1,0,HISTPROOF-SRC-2075920292,https://datos.inah.gob.mx/datos-abiertos/zonas-arqueologicas,0
+30032,Catemaco,ancestral_ritual_participation,wellness_spiritual,2,2,WEB4,https://veracruz.mx/productos.php,1
+30032,Catemaco,birdwatching,nature_observation,4,3,OFFICIAL-COM26SEP20|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/2026/09/20/naolinco-tequila-catemaco-y-mecayapan-experiencias-para-conocer-el-veracruz-comunitario/,1
+30032,Catemaco,boat_excursion,water_adventure,7,6,OFFICIAL-COM26SEP20|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/2026/09/20/naolinco-tequila-catemaco-y-mecayapan-experiencias-para-conocer-el-veracruz-comunitario/,1
+30032,Catemaco,camping,land_adventure,3,3,PDF2|WEB4,https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://veracruz.mx/productos.php,1
+30032,Catemaco,ethnobotanical_learning,nature_observation,1,1,WEB4,https://veracruz.mx/productos.php,1
+30032,Catemaco,hiking,land_adventure,14,13,OFFICIAL-COM26SEP20|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/2026/09/20/naolinco-tequila-catemaco-y-mecayapan-experiencias-para-conocer-el-veracruz-comunitario/,1
+30032,Catemaco,kayaking,water_adventure,5,5,WEB4|PDF4,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,1
+30032,Catemaco,massage,wellness_spiritual,1,1,WEB4,https://veracruz.mx/productos.php,1
+30032,Catemaco,mineral_clay_treatment,traditional_crafts,4,4,WEB4,https://veracruz.mx/productos.php,1
+30032,Catemaco,natural_pool_jumping,other_specific_unclassified,3,3,PDF2|WEB4,https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://veracruz.mx/productos.php,1
+30032,Catemaco,rappelling,land_adventure,3,3,WEB4,https://veracruz.mx/productos.php,1
+30032,Catemaco,spiritual_cleansing_ritual,wellness_spiritual,3,3,WEB4,https://veracruz.mx/productos.php,1
+30032,Catemaco,swimming,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30032,Catemaco,temazcal,wellness_spiritual,4,4,WEB4,https://veracruz.mx/productos.php,1
+30032,Catemaco,traditional_cooking_workshop,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30033,Cazones de Herrera,scuba_diving,water_adventure,1,0,OFFICIAL-SECTUR_REG,https://www.veracruz.gob.mx/turismo/regiones-turisticas/,0
+30033,Cazones de Herrera,snorkeling,water_adventure,1,0,OFFICIAL-SECTUR_SOL,https://www.veracruz.gob.mx/turismo/sol-playa/,0
+30058,Chicontepec,gastronomy_tasting_tour,food_agriculture,1,0,OFFICIAL-INDIG_PAR,https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30058,Chicontepec,hiking,land_adventure,1,0,OFFICIAL-INDIG_PAR,https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30058,Chicontepec,horseback_riding,land_adventure,1,0,OFFICIAL-INDIG_PAR,https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30038,Coatepec,4x4_mountain_transfer,land_adventure,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,1
+30038,Coatepec,canyoning,land_adventure,1,0,OFFICIAL-SECTUR_NAT,https://www.veracruz.gob.mx/turismo/turismo-de-naturaleza/,1
+30038,Coatepec,coffee_cupping,food_agriculture,5,5,WEB4,https://veracruz.mx/productos.php,1
+30038,Coatepec,coffee_farm_visit,food_agriculture,5,5,WEB4,https://veracruz.mx/productos.php,1
+30038,Coatepec,coffee_roasting,food_agriculture,4,4,WEB4,https://veracruz.mx/productos.php,1
+30038,Coatepec,coffee_tasting,food_agriculture,3,3,PDF1|WEB4|PDF5,https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://veracruz.mx/productos.php,1
+30038,Coatepec,horseback_riding,land_adventure,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,1
+30038,Coatepec,museum_visit,history_culture,2,2,WEB4,https://veracruz.mx/productos.php,1
+30038,Coatepec,orchid_museum_visit,history_culture,2,2,WEB4|PDF6,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://sic.gob.mx/ficha.php?table=museo&table_id=2304,1
+30039,Coatzacoalcos,boat_excursion,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30039,Coatzacoalcos,guided_city_tour,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30039,Coatzacoalcos,kayaking,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30039,Coatzacoalcos,museum_visit,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30047,Coscomatepec,mountain_biking,land_adventure,1,0,OFFICIAL-SECTUR_NAT,https://www.veracruz.gob.mx/turismo/turismo-de-naturaleza/,0
+30044,Córdoba,coffee_cupping,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30044,Córdoba,coffee_tasting,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30044,Córdoba,museum_visit,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30044,Córdoba,temazcal,wellness_spiritual,1,1,WEB4,https://veracruz.mx/productos.php,0
+30065,Emiliano Zapata,birdwatching,nature_observation,1,1,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,camping,land_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,coffee_farm_visit,food_agriculture,3,3,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,coffee_grinding,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,coffee_harvesting,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,coffee_planting,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,coffee_roasting,food_agriculture,2,2,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,coffee_tasting,food_agriculture,3,3,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,hiking,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,paragliding,land_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30068,Fortín,temazcal,wellness_spiritual,1,1,WEB4,https://veracruz.mx/productos.php,0
+30071,Huatusco,coffee_farm_visit,food_agriculture,1,0,HISTPROOF-SRC-1083196369,https://www.veracruz.gob.mx/turismo/wp-content/uploads/sites/15/2025/03/2025-Rutas-Turisticas-FITUR.pdf,0
+30071,Huatusco,coffee_tasting,food_agriculture,1,0,HISTPROOF-SRC-1083196369,https://www.veracruz.gob.mx/turismo/wp-content/uploads/sites/15/2025/03/2025-Rutas-Turisticas-FITUR.pdf,0
+30073,Hueyapan de Ocampo,community_museum_visit,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30073,Hueyapan de Ocampo,community_plant_nursery_visit,other_specific_unclassified,1,1,WEB4,https://veracruz.mx/productos.php,0
+30073,Hueyapan de Ocampo,hiking,land_adventure,3,1,OFFICIAL-FITUR25|OFFICIAL-INDIG_PAR|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/|https://www.veracruz.gob.mx/turismo/wp-content/uploads/sites/15/2025/03/2025-Rutas-Turisticas-FITUR.pdf,0
+30073,Hueyapan de Ocampo,natural_pool_jumping,other_specific_unclassified,1,1,WEB4,https://veracruz.mx/productos.php,0
+30073,Hueyapan de Ocampo,rappelling,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,0
+30073,Hueyapan de Ocampo,wildlife_observation,nature_observation,1,1,WEB4,https://veracruz.mx/productos.php,0
+30073,Hueyapan de Ocampo,ziplining,land_adventure,2,1,OFFICIAL-INDIG_PAR|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30088,Jalcomulco,canyoning,land_adventure,1,1,PDF2,https://veracruz.mx/catalogo_de_experiencias_web.pdf,1
+30088,Jalcomulco,hiking,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,1
+30088,Jalcomulco,kayaking,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30088,Jalcomulco,rafting,water_adventure,6,6,WEB4,https://veracruz.mx/productos.php,1
+30088,Jalcomulco,rappelling,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,1
+30088,Jalcomulco,temazcal,wellness_spiritual,2,2,WEB4,https://veracruz.mx/productos.php,1
+30088,Jalcomulco,ziplining,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,1
+30089,Jáltipan,son_jarocho_festival_attendance,history_culture,1,0,HISTPROOF-SRC-3493506130,https://www.veracruz.gob.mx/2024/12/26/con-sus-mas-grandes-exponentes-celebra-jaltipan-31-anos-del-festival-de-son-jarocho/,0
+30016,La Antigua,archaeological_visit,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30016,La Antigua,boat_excursion,water_adventure,2,2,WEB4,https://veracruz.mx/productos.php,0
+30016,La Antigua,colonial_heritage_church_house_visit,history_culture,2,2,WEB4|PDF7,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30016,La Antigua,colonial_house_visit,history_culture,4,3,OFFICIAL-ANTIGUA_SECTUR|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/2025/04/28/explora-la-antigua-y-descubre-la-historia-viva-de-la-casa-de-hernan-cortes/,0
+30016,La Antigua,river_boat_navigation,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30132,Las Vigas de Ramírez,aguamiel_extraction,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30132,Las Vigas de Ramírez,aguamiel_tasting,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30137,Los Reyes,herpetology_observation,nature_observation,1,1,WEB4,https://veracruz.mx/productos.php,0
+30137,Los Reyes,wildlife_field_research_expedition,nature_observation,2,2,WEB4|PDF3,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30104,Mecayapan,cycling,land_adventure,1,0,OFFICIAL-INDIG_PAR,https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30104,Mecayapan,hiking,land_adventure,1,0,OFFICIAL-COM26SEP20,https://www.veracruz.gob.mx/2026/09/20/naolinco-tequila-catemaco-y-mecayapan-experiencias-para-conocer-el-veracruz-comunitario/,0
+30104,Mecayapan,kayaking,water_adventure,3,0,OFFICIAL-COM26SEP20|OFFICIAL-INDIG_PAR|OFFICIAL-OLM25MAR02,https://www.veracruz.gob.mx/2026/09/20/naolinco-tequila-catemaco-y-mecayapan-experiencias-para-conocer-el-veracruz-comunitario/|https://www.veracruz.gob.mx/turismo/2025/03/03/encanto-olmeca-un-viaje-a-la-cultura-y-naturaleza-de-veracruz/|https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30104,Mecayapan,snorkeling,water_adventure,1,0,OFFICIAL-INDIG_PAR,https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30104,Mecayapan,turtle_hatchling_release,nature_observation,1,0,OFFICIAL-OLM25MAR02,https://www.veracruz.gob.mx/turismo/2025/03/03/encanto-olmeca-un-viaje-a-la-cultura-y-naturaleza-de-veracruz/,0
+30104,Mecayapan,ziplining,land_adventure,1,0,OFFICIAL-OLM25MAR02,https://www.veracruz.gob.mx/turismo/2025/03/03/encanto-olmeca-un-viaje-a-la-cultura-y-naturaleza-de-veracruz/,0
+30108,Minatitlán,kayaking,water_adventure,1,0,HISTPROOF-SRC-1936230027,https://www.veracruz.mx/atractivo.php?idnota=2657,0
+30108,Minatitlán,river_boat_navigation,water_adventure,1,0,HISTPROOF-SRC-1936230027,https://www.veracruz.mx/atractivo.php?idnota=2657,0
+30109,Misantla,archaeological_visit,history_culture,2,2,WEB4,https://veracruz.mx/productos.php,0
+30112,Naolinco,guided_heritage_walk,history_culture,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30112,Naolinco,leather_shoemaking_demonstration,traditional_crafts,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30112,Naolinco,pottery_making_workshop,traditional_crafts,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30113,Naranjal,hiking,land_adventure,1,0,OFFICIAL-COM26SEP07,https://www.veracruz.gob.mx/2026/09/07/explora-una-forma-diferente-de-conocer-veracruz-mediante-el-turismo-comunitario/,0
+30113,Naranjal,wildlife_observation,nature_observation,1,0,OFFICIAL-COM26SEP07,https://www.veracruz.gob.mx/2026/09/07/explora-una-forma-diferente-de-conocer-veracruz-mediante-el-turismo-comunitario/,0
+30114,Nautla,cycling,land_adventure,1,0,S4_EXT_NAUTLA_VM_20261016,https://visitmexico.com/en/destino/18167/esnautla-ennautla,0
+30114,Nautla,mangrove_excursion,water_adventure,1,0,S4_EXT_NAUTLA_VM_20261016,https://visitmexico.com/en/destino/18167/esnautla-ennautla,0
+30115,Nogales,rappelling,land_adventure,1,0,OFFICIAL-SECTUR_NAT,https://www.veracruz.gob.mx/turismo/turismo-de-naturaleza/,0
+30118,Orizaba,cable_car_ride,scenic_transport,7,7,WEB4|PDF2|PDF5,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,1
+30118,Orizaba,museum_visit,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30122,Pajapan,boat_excursion,water_adventure,3,2,OFFICIAL-OLM25MAR02|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/2025/03/03/encanto-olmeca-un-viaje-a-la-cultura-y-naturaleza-de-veracruz/,0
+30122,Pajapan,kayaking,water_adventure,2,2,WEB4,https://veracruz.mx/productos.php,0
+30124,Papantla,archaeological_visit,history_culture,9,9,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,aromatherapy,wellness_spiritual,3,3,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,artisan_workshop,other_specific_unclassified,1,1,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,guided_city_tour,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,guided_heritage_walk,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,hiking,land_adventure,3,2,OFFICIAL-COM26SEP07|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/2026/09/07/explora-una-forma-diferente-de-conocer-veracruz-mediante-el-turismo-comunitario/,1
+30124,Papantla,hydrotherapy,wellness_spiritual,3,3,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,medicinal_plant_walk,wellness_spiritual,2,2,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,museum_visit,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,spiritual_cleansing_ritual,wellness_spiritual,4,4,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,traditional_cooking_workshop,food_agriculture,2,2,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,traditional_medicine_experience,wellness_spiritual,1,1,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,vanilla_extract_workshop,food_agriculture,2,2,WEB4,https://veracruz.mx/productos.php,1
+30124,Papantla,vanilla_planting,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30131,Poza Rica de Hidalgo,guided_heritage_walk,history_culture,1,0,HISTPROOF-SRC-2727574070,https://www.veracruz.gob.mx/turismo/2026/03/23/descubre-los-atractivos-turisticos-del-norte-de-veracruz-durante-cumbre-tajin/,0
+30134,Puente Nacional,birdwatching,nature_observation,1,1,PDF1,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30123,Pánuco,gastronomy_tasting_tour,food_agriculture,1,0,HISTPROOF-SRC-3063388522,https://www.veracruz.gob.mx/2025/09/19/huasteca-veracruzana-destino-de-raices-ancestrales-musica-y-paisajes-que-enamoran/,0
+30141,San Andrés Tuxtla,birdwatching,nature_observation,2,2,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,boat_excursion,water_adventure,2,2,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,canyoning,land_adventure,2,2,PDF2|WEB4,https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,diving,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,hiking,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,kayaking,water_adventure,2,2,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,marine_cave_exploration,land_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,natural_pool_jumping,other_specific_unclassified,3,3,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,rappelling,land_adventure,8,8,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,snorkeling,water_adventure,4,4,PDF1|WEB4,https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,traditional_cooking_workshop,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30141,San Andrés Tuxtla,waterfall_visit,nature_observation,2,2,WEB4|PDF3,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,1
+30141,San Andrés Tuxtla,ziplining,land_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30211,San Rafael,hydrotherapy,wellness_spiritual,2,2,WEB4,https://veracruz.mx/productos.php,0
+30143,Santiago Tuxtla,museum_visit,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30149,Soteapan,birdwatching,nature_observation,2,1,OFFICIAL-FITUR25|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/wp-content/uploads/sites/15/2025/03/2025-Rutas-Turisticas-FITUR.pdf,0
+30149,Soteapan,hiking,land_adventure,4,3,OFFICIAL-OLM25MAR02|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/2025/03/03/encanto-olmeca-un-viaje-a-la-cultura-y-naturaleza-de-veracruz/,0
+30149,Soteapan,mountain_biking,land_adventure,1,0,OFFICIAL-OLM25MAR02,https://www.veracruz.gob.mx/turismo/2025/03/03/encanto-olmeca-un-viaje-a-la-cultura-y-naturaleza-de-veracruz/,0
+30149,Soteapan,rappelling,land_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30149,Soteapan,temazcal,wellness_spiritual,3,2,OFFICIAL-INDIG_PAR|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30149,Soteapan,traditional_medicine_experience,wellness_spiritual,1,0,OFFICIAL-INDIG_PAR,https://www.veracruz.gob.mx/turismo/paraisos-indigenas-de-veracruz/,0
+30151,Tamiahua,boat_excursion,water_adventure,2,2,WEB4,https://veracruz.mx/productos.php,0
+30151,Tamiahua,camping,land_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30151,Tamiahua,fishing,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30151,Tamiahua,kayaking,water_adventure,2,2,WEB4|PDF4,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30151,Tamiahua,scuba_diving,water_adventure,1,0,OFFICIAL-SECTUR_SOL,https://www.veracruz.gob.mx/turismo/sol-playa/,0
+30151,Tamiahua,sport_fishing,water_adventure,2,1,OFFICIAL-SECTUR_SOL|PDF4,https://www.veracruz.gob.mx/turismo/sol-playa/|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30158,Tecolutla,birdwatching,nature_observation,1,0,OFFICIAL-SECTUR_NAT,https://www.veracruz.gob.mx/turismo/turismo-de-naturaleza/,1
+30158,Tecolutla,boat_excursion,water_adventure,1,0,OFFICIAL-SECTUR_NAT,https://www.veracruz.gob.mx/turismo/turismo-de-naturaleza/,1
+30158,Tecolutla,horseback_riding,land_adventure,1,0,OFFICIAL-SECTUR_REG,https://www.veracruz.gob.mx/turismo/regiones-turisticas/,1
+30161,Tempoal,xantolo_festival_attendance,history_culture,1,0,HISTPROOF-SRC-3487434861,https://www.veracruz.gob.mx/2025/10/25/presenta-secver-la-cartelera-cultural-de-dia-de-muertos-en-las-huastecas-alta-y-baja/,0
+30164,Teocelo,canyoning,land_adventure,1,1,PDF2,https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30168,Tequila,hiking,land_adventure,1,0,OFFICIAL-COM26SEP20,https://www.veracruz.gob.mx/2026/09/20/naolinco-tequila-catemaco-y-mecayapan-experiencias-para-conocer-el-veracruz-comunitario/,0
+30172,Texistepec,archaeological_visit,history_culture,1,0,HISTPROOF-SRC-1571053113,https://lugares.inah.gob.mx/es/node/5383,0
+30178,Tlacotalpan,boat_excursion,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30178,Tlacotalpan,cycling,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,1
+30178,Tlacotalpan,guided_city_tour,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30178,Tlacotalpan,guided_heritage_walk,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30178,Tlacotalpan,museum_visit,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30178,Tlacotalpan,river_boat_navigation,water_adventure,2,2,WEB4|PDF2,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,1
+30182,Tlalnelhuayocan,hiking,land_adventure,1,0,OFFICIAL-CTR26JAN14,https://www.veracruz.gob.mx/2026/01/14/sectur-inicia-visitas-a-experiencias-turisticas-comunitarias-de-la-zona-centro-de-veracruz/,0
+30183,Tlapacoyan,rafting,water_adventure,4,3,OFFICIAL-SECTUR_NAT|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/turismo-de-naturaleza/,0
+30183,Tlapacoyan,ziplining,land_adventure,2,2,WEB4,https://veracruz.mx/productos.php,0
+30189,Tuxpan,hookah_diving,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30189,Tuxpan,scuba_diving,water_adventure,1,0,OFFICIAL-SECTUR_SOL,https://www.veracruz.gob.mx/turismo/sol-playa/,0
+30191,Ursulo Galván,archaeological_visit,history_culture,7,7,WEB4,https://veracruz.mx/productos.php,0
+30191,Ursulo Galván,atv,land_adventure,5,5,WEB4,https://veracruz.mx/productos.php,0
+30191,Ursulo Galván,sandboarding,land_adventure,6,6,WEB4|PDF2|PDF6,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30192,Vega de Alatorre,archaeological_visit,history_culture,1,0,HISTPROOF-SRC-2594875304,https://lugares.inah.gob.mx/es/node/4430,0
+30193,Veracruz,coffee_cupping,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30193,Veracruz,diving,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30193,Veracruz,fortress_visit,history_culture,2,2,WEB4,https://veracruz.mx/productos.php,1
+30193,Veracruz,guided_city_tour,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30193,Veracruz,guided_heritage_walk,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30193,Veracruz,kayaking,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30193,Veracruz,snorkeling,water_adventure,1,1,WEB4,https://veracruz.mx/productos.php,1
+30087,Xalapa,botanical_garden_visit,nature_observation,3,3,WEB4|PDF6,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://jardin.inecol.mx/,1
+30087,Xalapa,guided_heritage_walk,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,1
+30087,Xalapa,museum_visit,history_culture,5,5,WEB4|PDF5,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,1
+30092,Xico,canyoning,land_adventure,3,2,OFFICIAL-SECTUR_NAT|PDF2|WEB4,https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/turismo/turismo-de-naturaleza/,0
+30092,Xico,coffee_cupping,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30092,Xico,coffee_roasting,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30092,Xico,guided_city_tour,history_culture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30092,Xico,hiking,land_adventure,1,0,OFFICIAL-COM26SEP07,https://www.veracruz.gob.mx/2026/09/07/explora-una-forma-diferente-de-conocer-veracruz-mediante-el-turismo-comunitario/,0
+30092,Xico,museum_visit,history_culture,3,2,OFFICIAL-COM26SEP07|WEB4,https://veracruz.mx/productos.php|https://www.veracruz.gob.mx/2026/09/07/explora-una-forma-diferente-de-conocer-veracruz-mediante-el-turismo-comunitario/,0
+30092,Xico,natural_pool_jumping,other_specific_unclassified,1,1,WEB4,https://veracruz.mx/productos.php,0
+30092,Xico,rappelling,land_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30092,Xico,temazcal,wellness_spiritual,1,1,WEB4,https://veracruz.mx/productos.php,0
+30092,Xico,traditional_cooking_workshop,food_agriculture,1,1,WEB4,https://veracruz.mx/productos.php,0
+30092,Xico,waterfall_visit,nature_observation,1,1,WEB4,https://veracruz.mx/productos.php,0
+30092,Xico,ziplining,land_adventure,2,2,PDF2|WEB4,https://veracruz.mx/catalogo_de_experiencias_web.pdf|https://veracruz.mx/productos.php,0
+30196,Yanga,museum_visit,history_culture,1,0,S4_EXT_YANGA_MUSEUM_20261016,https://www.gob.mx/cultura/prensa/a-partir-de-yanga-el-museo-regional-de-palmillas-recupera-el-tema-de-la-afrodescendencia-en-veracruz?idiom=es-MX,0
+30201,Zongolica,kayaking,water_adventure,2,2,WEB4|PDF4,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0
+30203,Zozocolco de Hidalgo,hiking,land_adventure,1,1,WEB4,https://veracruz.mx/productos.php,0
+30203,Zozocolco de Hidalgo,paper_balloon_workshop,traditional_crafts,2,2,WEB4|PDF3,https://veracruz.mx/productos.php|https://veracruz.mx/catalogo_de_experiencias_web.pdf,0

@@ -1,0 +1,7 @@
+﻿Presupuesto_MXN,Gastado_MXN,Impacto_Optimo_Z,Precio_Sombra_Presupuesto,Estado
+20000,20000.0,32410.46,1.6643,Óptimo certificado
+25000,25000.0,40536.06,1.6422,Óptimo certificado
+30000,30000.0,48189.17,1.5095,Óptimo certificado
+30100,30100.0,48337.68,1.5095,Óptimo certificado
+38000,,,,Infactible (rebasa capacidad de carga)
+42000,,,,Infactible (rebasa capacidad de carga)

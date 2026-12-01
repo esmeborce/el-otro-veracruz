@@ -1,0 +1,5 @@
+﻿Variable,Escenario_Favorable_pct,Escenario_Adverso_pct,Rango_pp
+Factor clima/redes (±20%),0.49,16.532,16.042
+Tasa de conversión (±20%),0.486,16.824,16.338
+Presupuesto asignado (±20%),0.486,16.827,16.341
+Capacidad segura (±20%),0.8089999999999999,20.721999999999998,19.912999999999997
